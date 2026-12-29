@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Temp & local outputs
+*.key
+*.pdf
+*.pptx
+*.m4v
+*.mov
+*.applescript
+tmp/
+out/

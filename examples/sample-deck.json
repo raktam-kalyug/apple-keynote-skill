@@ -1,0 +1,193 @@
+{
+  "theme": "Basic White",
+  "width": 1920,
+  "height": 1080,
+  "slide_numbers": false,
+  "slides": [
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Opening title slide — pause 2 seconds before introducing the agenda.",
+      "transition": {
+        "effect": "dissolve",
+        "duration": 0.6,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#0F172A"
+        },
+        {
+          "type": "card",
+          "x": 120,
+          "y": 325,
+          "width": 14,
+          "height": 345,
+          "background_color": "#38BDF8"
+        },
+        {
+          "type": "text",
+          "text": "Q4 PRODUCT BRIEF",
+          "x": 170,
+          "y": 320,
+          "width": 1200,
+          "height": 50,
+          "font": "AvenirNext-DemiBold",
+          "size": 24,
+          "color": "#38BDF8"
+        },
+        {
+          "type": "text",
+          "text": "Faster Workflows with",
+          "x": 170,
+          "y": 390,
+          "width": 1500,
+          "height": 100,
+          "font": "AvenirNext-Bold",
+          "size": 76,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "Native Keynote Automation",
+          "x": 170,
+          "y": 485,
+          "width": 1500,
+          "height": 100,
+          "font": "AvenirNext-Bold",
+          "size": 76,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "Built directly on macOS with zero external dependencies",
+          "x": 170,
+          "y": 620,
+          "width": 1200,
+          "height": 60,
+          "font": "AvenirNext-Regular",
+          "size": 30,
+          "color": "#94A3B8"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Highlight the three measurable wins from automating slide creation.",
+      "transition": {
+        "effect": "push",
+        "duration": 0.5,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "Key Results & Metrics",
+          "x": 120,
+          "y": 90,
+          "width": 1200,
+          "height": 80,
+          "font": "AvenirNext-Bold",
+          "size": 52,
+          "color": "#0F172A"
+        },
+        {
+          "type": "card",
+          "text": "3.4×\nFaster deck drafts",
+          "x": 120,
+          "y": 230,
+          "width": 520,
+          "height": 180,
+          "background_color": "#0EA5E9",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-Bold",
+          "size": 40,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "43\nNative slide transitions",
+          "x": 700,
+          "y": 230,
+          "width": 520,
+          "height": 180,
+          "background_color": "#1E293B",
+          "color": "#F8FAFC",
+          "font": "AvenirNext-Bold",
+          "size": 40,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "6\nExport formats built in",
+          "x": 1280,
+          "y": 230,
+          "width": 520,
+          "height": 180,
+          "background_color": "#10B981",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-Bold",
+          "size": 40,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "table",
+          "name": "Output Matrix",
+          "x": 120,
+          "y": 485,
+          "width": 800,
+          "height": 380,
+          "header_rows": 1,
+          "header_columns": 0,
+          "header_bg": "#0F172A",
+          "header_text_color": "#FFFFFF",
+          "body_bg": "#FFFFFF",
+          "alt_row_bg": "#F1F5F9",
+          "body_text_color": "#1E293B",
+          "font": "AvenirNext-Regular",
+          "font_size": 20,
+          "header_font": "AvenirNext-DemiBold",
+          "header_font_size": 22,
+          "headers": ["Quarter", "Decks Built", "Avg Minutes"],
+          "rows": [
+            ["Q1", 12, 48],
+            ["Q2", 24, 31],
+            ["Q3", 39, 19],
+            ["Q4", 58, 14]
+          ]
+        },
+        {
+          "type": "chart",
+          "chart_type": "vertical_bar_2d",
+          "group_by": "column",
+          "row_names": ["Q1", "Q2", "Q3", "Q4"],
+          "column_names": ["Decks Built"],
+          "data": [[12], [24], [39], [58]],
+          "x": 1060,
+          "y": 475,
+          "width": 740,
+          "height": 420
+        }
+      ]
+    }
+  ]
+}
