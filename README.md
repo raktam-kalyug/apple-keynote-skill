@@ -95,7 +95,7 @@ apple-keynote-skill/
 ├── examples/sample-deck.json             # Working 2-slide deck specification
 ├── assets/                               # Rendered preview slides for README
 ├── tests/test_keynote_helper.py          # Stdlib unittest suite (runs without Keynote)
-└── .github/workflows/ci.yml              # Automated CI across Python 3.9, 3.11, 3.13
+└── .github/workflows/ci.yml              # Automated CI across Python 3.11, 3.12, 3.13
 ```
 
 ## Known Keynote 14.4 AppleScript Limits
