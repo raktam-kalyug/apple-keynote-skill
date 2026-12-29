@@ -27,7 +27,7 @@ Generated directly in Keynote 14.4 from [`examples/sample-deck.json`](examples/s
 ## Requirements
 
 - macOS with **Apple Keynote** installed (verified on Keynote `14.4`)
-- Python `3.9+` (stdlib only — no `pip install` needed)
+- Python `3.9+` compatible stdlib (no `pip install` needed; CI-tested on `3.11`, `3.12`, and `3.13`)
 - macOS **Automation** permission for your terminal/host app to control Keynote (prompted automatically on first run)
 
 ## Installation
