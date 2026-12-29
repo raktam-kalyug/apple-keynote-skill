@@ -7,13 +7,20 @@
 
 An open-source **Antigravity / Agent Skill** that lets AI agents create, edit, inspect, present, and export native presentations directly in **Apple Keynote** on macOS — with **zero third-party Python dependencies**.
 
-## Preview
+## Demo
 
-Generated directly in Keynote 14.4 from [`examples/sample-deck.json`](examples/sample-deck.json) using a single command:
+Generated directly in **Apple Keynote 14.4** from JSON specs with zero third-party dependencies:
 
-| Slide 1 — Cover | Slide 2 — Metrics, Table & Native Chart |
-| :---: | :---: |
-| ![Sample cover slide generated in Keynote](assets/slide-1-cover.png) | ![Sample metrics slide with KPI cards, table, and bar chart](assets/slide-2-metrics.png) |
+![Animated demo of native Keynote slides generated from JSON specs](assets/demo.gif)
+
+## Ready-to-Use Templates
+
+| Template | Format | Slides | Best For | Preview |
+| --- | :---: | :---: | --- | :---: |
+| [`examples/sample-deck.json`](examples/sample-deck.json) | `1920×1080` | 2 | Quick product brief & KPI smoke test | <img src="assets/slide-2-metrics.png" width="220" alt="Sample deck preview"> |
+| [`examples/pitch-deck.json`](examples/pitch-deck.json) | `1920×1080` | 5 | Startup seed pitch (Problem, Solution, Traction w/ `=SUM`/`=MAX`, Ask) | <img src="assets/preview-pitch.png" width="220" alt="Pitch deck preview"> |
+| [`examples/tech-talk.json`](examples/tech-talk.json) | `1920×1080` | 4 | Engineering talk (Comparison cards, Benchmark table + horizontal bar chart, Takeaways) | <img src="assets/preview-tech.png" width="220" alt="Tech talk preview"> |
+| [`examples/vertical-story.json`](examples/vertical-story.json) | `1080×1920` | 3 | Vertical Shorts / Reels / TikTok storyboard frames | <img src="assets/preview-vertical.png" width="90" alt="Vertical story preview"> |
 
 ## Features
 
@@ -42,6 +49,15 @@ git clone https://github.com/raktam-kalyug/apple-keynote-skill.git ~/.gemini/con
 
 ```bash
 git clone https://github.com/raktam-kalyug/apple-keynote-skill.git .agents/skills/apple-keynote
+```
+
+### Other Agent Skills Tools (Claude Code, etc.)
+
+Because `SKILL.md` follows the portable Agent Skills format, clone it into your agent's skills directory:
+
+```bash
+# Claude Code
+git clone https://github.com/raktam-kalyug/apple-keynote-skill.git ~/.claude/skills/apple-keynote
 ```
 
 Once cloned, Antigravity discovers the skill automatically from `SKILL.md`. Just ask in natural language — for example:
@@ -92,7 +108,7 @@ apple-keynote-skill/
 ├── SKILL.md                              # Agent Skill instructions & frontmatter
 ├── scripts/keynote_helper.py             # Zero-dependency Python + AppleScript CLI
 ├── references/keynote-sdef-cheatsheet.md # Verified Keynote 14.4 AppleScript reference
-├── examples/sample-deck.json             # Working 2-slide deck specification
+├── examples/                             # Ready-to-use pitch, tech-talk, brief, and vertical templates
 ├── assets/                               # Rendered preview slides for README
 ├── tests/test_keynote_helper.py          # Stdlib unittest suite (runs without Keynote)
 └── .github/workflows/ci.yml              # Automated CI across Python 3.11, 3.12, 3.13

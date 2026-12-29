@@ -1,0 +1,214 @@
+{
+  "theme": "Basic Black",
+  "width": 1080,
+  "height": 1920,
+  "slide_numbers": false,
+  "slides": [
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Vertical 9:16 storyboard frame 1 — strong cold-open hook.",
+      "transition": {
+        "effect": "dissolve",
+        "duration": 0.4,
+        "automatic": true,
+        "delay": 2.0
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "background_color": "#090D16"
+        },
+        {
+          "type": "card",
+          "x": 90,
+          "y": 540,
+          "width": 140,
+          "height": 12,
+          "background_color": "#F43F5E"
+        },
+        {
+          "type": "text",
+          "text": "KEYNOTE TIP #1",
+          "x": 90,
+          "y": 585,
+          "width": 900,
+          "height": 50,
+          "font": "AvenirNext-DemiBold",
+          "size": 30,
+          "color": "#F43F5E"
+        },
+        {
+          "type": "text",
+          "text": "Stop Building",
+          "x": 90,
+          "y": 670,
+          "width": 900,
+          "height": 120,
+          "font": "AvenirNext-Bold",
+          "size": 96,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "Slides Manually",
+          "x": 90,
+          "y": 780,
+          "width": 900,
+          "height": 120,
+          "font": "AvenirNext-Bold",
+          "size": 96,
+          "color": "#38BDF8"
+        },
+        {
+          "type": "text",
+          "text": "One JSON spec builds native .key decks in seconds.",
+          "x": 90,
+          "y": 950,
+          "width": 880,
+          "height": 130,
+          "font": "AvenirNext-Regular",
+          "size": 40,
+          "color": "#CBD5E1"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Vertical 9:16 frame 2 — proof points stacked inside Shorts safe zone.",
+      "transition": {
+        "effect": "push",
+        "duration": 0.4,
+        "automatic": true,
+        "delay": 2.0
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "background_color": "#0F172A"
+        },
+        {
+          "type": "text",
+          "text": "3 Reasons It Wins",
+          "x": 90,
+          "y": 320,
+          "width": 900,
+          "height": 100,
+          "font": "AvenirNext-Bold",
+          "size": 72,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "card",
+          "text": "0\nPython dependencies",
+          "x": 90,
+          "y": 500,
+          "width": 900,
+          "height": 260,
+          "background_color": "#0EA5E9",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-Bold",
+          "size": 52,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "43\nNative slide transitions",
+          "x": 90,
+          "y": 820,
+          "width": 900,
+          "height": 260,
+          "background_color": "#1E293B",
+          "color": "#F8FAFC",
+          "font": "AvenirNext-Bold",
+          "size": 52,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "100%\nEditable in Keynote",
+          "x": 90,
+          "y": 1140,
+          "width": 900,
+          "height": 260,
+          "background_color": "#10B981",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-Bold",
+          "size": 52,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Vertical 9:16 frame 3 — clean CTA.",
+      "transition": {
+        "effect": "dissolve",
+        "duration": 0.4,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "background_color": "#090D16"
+        },
+        {
+          "type": "text",
+          "text": "Free & Open Source",
+          "x": 90,
+          "y": 640,
+          "width": 900,
+          "height": 110,
+          "font": "AvenirNext-Bold",
+          "size": 74,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "card",
+          "text": "git clone apple-keynote-skill",
+          "x": 90,
+          "y": 810,
+          "width": 900,
+          "height": 150,
+          "background_color": "#1E293B",
+          "color": "#34D399",
+          "font": "Menlo-Bold",
+          "size": 34,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "text",
+          "text": "MIT License  ·  macOS + Keynote 14.x",
+          "x": 90,
+          "y": 1020,
+          "width": 900,
+          "height": 60,
+          "font": "AvenirNext-Medium",
+          "size": 32,
+          "color": "#94A3B8"
+        }
+      ]
+    }
+  ]
+}

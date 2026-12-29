@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.1.0] - 2026-12-29
+
+### Added
+- Three ready-to-use Keynote JSON templates verified live in Keynote 14.4:
+  - `examples/pitch-deck.json` (5-slide startup seed pitch with `=SUM`/`=MAX` formulas and growth chart)
+  - `examples/tech-talk.json` (4-slide engineering talk with comparison cards and horizontal bar chart)
+  - `examples/vertical-story.json` (3-slide `1080×1920` vertical storyboard for Shorts/Reels)
+- Animated demo GIF (`assets/demo.gif`) and template preview thumbnails in `README.md`.
+- Cross-agent installation snippet (Antigravity global, workspace-local, and Claude Code).
+- Unit test coverage now validates every JSON template in `examples/`.
+
 ## [1.0.0] - 2026-12-29
 
 ### Added

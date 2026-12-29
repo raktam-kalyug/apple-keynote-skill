@@ -262,13 +262,16 @@ class TestCliAndSkillPackage(unittest.TestCase):
             with self.subTest(link=rel):
                 self.assertTrue(target.exists(), f"Broken link in SKILL.md: {rel}")
 
-    def test_sample_deck_json_valid(self) -> None:
-        spec = json.loads((REPO_ROOT / "examples" / "sample-deck.json").read_text(encoding="utf-8"))
-        self.assertGreaterEqual(len(spec["slides"]), 1)
-        # Ensure sample deck emits cleanly without invoking Keynote
-        for idx, slide in enumerate(spec["slides"], start=1):
-            lines = kh.emit_slide_populate(slide, f"s{idx}", idx)
-            self.assertTrue(lines)
+    def test_all_example_decks_valid(self) -> None:
+        example_files = sorted((REPO_ROOT / "examples").glob("*.json"))
+        self.assertGreaterEqual(len(example_files), 4)
+        for ex_path in example_files:
+            with self.subTest(example=ex_path.name):
+                spec = json.loads(ex_path.read_text(encoding="utf-8"))
+                self.assertGreaterEqual(len(spec["slides"]), 1)
+                for idx, slide in enumerate(spec["slides"], start=1):
+                    lines = kh.emit_slide_populate(slide, f"s{idx}", idx)
+                    self.assertTrue(lines)
 
 
 if __name__ == "__main__":

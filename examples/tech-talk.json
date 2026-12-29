@@ -1,0 +1,287 @@
+{
+  "theme": "Basic White",
+  "width": 1920,
+  "height": 1080,
+  "slide_numbers": false,
+  "slides": [
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Introduce why zero-dependency CLI tools age better inside agent ecosystems.",
+      "transition": {
+        "effect": "dissolve",
+        "duration": 0.5,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#0F172A"
+        },
+        {
+          "type": "text",
+          "text": "$ python3 keynote_helper.py build --spec deck.json",
+          "x": 140,
+          "y": 290,
+          "width": 1500,
+          "height": 55,
+          "font": "Menlo-Bold",
+          "size": 28,
+          "color": "#34D399"
+        },
+        {
+          "type": "text",
+          "text": "Shipping Reliable",
+          "x": 140,
+          "y": 380,
+          "width": 1500,
+          "height": 100,
+          "font": "AvenirNext-Bold",
+          "size": 84,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "Zero-Dependency Agent Tools",
+          "x": 140,
+          "y": 475,
+          "width": 1500,
+          "height": 100,
+          "font": "AvenirNext-Bold",
+          "size": 84,
+          "color": "#38BDF8"
+        },
+        {
+          "type": "text",
+          "text": "Engineering lessons from automating Apple Keynote 14.4",
+          "x": 140,
+          "y": 620,
+          "width": 1400,
+          "height": 60,
+          "font": "AvenirNext-Regular",
+          "size": 32,
+          "color": "#94A3B8"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Contrast brittle UI scripting against declarative AppleScript generation.",
+      "transition": {
+        "effect": "push",
+        "duration": 0.45,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "Architecture: Before vs After",
+          "x": 120,
+          "y": 90,
+          "width": 1500,
+          "height": 80,
+          "font": "AvenirNext-Bold",
+          "size": 56,
+          "color": "#0F172A"
+        },
+        {
+          "type": "card",
+          "text": "  Fragile UI Clicking\n\n  • Breaks on window resize\n  • Slow & flaky retries\n  • Hard to test in CI\n  • Leaks open documents",
+          "x": 120,
+          "y": 240,
+          "width": 800,
+          "height": 580,
+          "background_color": "#FEE2E2",
+          "color": "#7F1D1D",
+          "font": "AvenirNext-DemiBold",
+          "size": 32,
+          "alignment": "left",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "  Declarative JSON → AppleScript\n\n  • Exact pixel coordinates\n  • Strict input validation\n  • Cross-platform unit tests\n  • Guaranteed cleanup guards",
+          "x": 1000,
+          "y": 240,
+          "width": 800,
+          "height": 580,
+          "background_color": "#DCFCE7",
+          "color": "#14532D",
+          "font": "AvenirNext-DemiBold",
+          "size": 32,
+          "alignment": "left",
+          "vertical_alignment": "center"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Walk through build latency and reliability improvements across versions.",
+      "transition": {
+        "effect": "push",
+        "duration": 0.45,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "text": "Performance & Reliability Benchmarks",
+          "x": 120,
+          "y": 90,
+          "width": 1600,
+          "height": 80,
+          "font": "AvenirNext-Bold",
+          "size": 52,
+          "color": "#0F172A"
+        },
+        {
+          "type": "table",
+          "name": "Benchmark Table",
+          "x": 100,
+          "y": 260,
+          "width": 660,
+          "height": 390,
+          "header_rows": 1,
+          "header_bg": "#0F172A",
+          "header_text_color": "#FFFFFF",
+          "body_bg": "#FFFFFF",
+          "alt_row_bg": "#F1F5F9",
+          "body_text_color": "#1E293B",
+          "font": "AvenirNext-Regular",
+          "font_size": 21,
+          "header_font": "AvenirNext-DemiBold",
+          "header_font_size": 21,
+          "headers": ["Approach", "Build (s)", "Pass (%)"],
+          "rows": [
+            ["Manual", 480, 99],
+            ["GUI Script", 95, 72],
+            ["Unvalidated AS", 12, 81],
+            ["Validated Skill", 4, 99]
+          ]
+        },
+        {
+          "type": "chart",
+          "chart_type": "horizontal_bar_2d",
+          "group_by": "column",
+          "row_names": ["Manual", "GUI Script", "Unvalidated AS", "Validated Skill"],
+          "column_names": ["Pass Rate (%)"],
+          "data": [[99], [72], [81], [99]],
+          "x": 1080,
+          "y": 250,
+          "width": 740,
+          "height": 420
+        },
+        {
+          "type": "text",
+          "text": "Unit test suite (21 tests) executes in < 100ms on Linux, macOS, and Windows",
+          "x": 120,
+          "y": 790,
+          "width": 1600,
+          "height": 50,
+          "font": "AvenirNext-Medium",
+          "size": 24,
+          "color": "#475569"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Leave attendees with three transferable design principles.",
+      "transition": {
+        "effect": "dissolve",
+        "duration": 0.5,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#0F172A"
+        },
+        {
+          "type": "text",
+          "text": "Key Takeaways",
+          "x": 140,
+          "y": 140,
+          "width": 1200,
+          "height": 90,
+          "font": "AvenirNext-Bold",
+          "size": 68,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "card",
+          "text": "   01  ·  Always validate generated scripts like untrusted SQL",
+          "x": 140,
+          "y": 310,
+          "width": 1640,
+          "height": 120,
+          "background_color": "#1E293B",
+          "color": "#38BDF8",
+          "font": "AvenirNext-DemiBold",
+          "size": 34,
+          "alignment": "left",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "   02  ·  Test the real target app — sdef docs hide runtime quirks",
+          "x": 140,
+          "y": 470,
+          "width": 1640,
+          "height": 120,
+          "background_color": "#1E293B",
+          "color": "#34D399",
+          "font": "AvenirNext-DemiBold",
+          "size": 34,
+          "alignment": "left",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "   03  ·  Visual inspection catches layout bugs unit tests miss",
+          "x": 140,
+          "y": 630,
+          "width": 1640,
+          "height": 120,
+          "background_color": "#1E293B",
+          "color": "#FBBF24",
+          "font": "AvenirNext-DemiBold",
+          "size": 34,
+          "alignment": "left",
+          "vertical_alignment": "center"
+        }
+      ]
+    }
+  ]
+}

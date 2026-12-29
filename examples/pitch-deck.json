@@ -1,0 +1,464 @@
+{
+  "theme": "Basic White",
+  "width": 1920,
+  "height": 1080,
+  "slide_numbers": false,
+  "slides": [
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Hook the room with one clear sentence about the customer outcome.",
+      "transition": {
+        "effect": "dissolve",
+        "duration": 0.6,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#090D16"
+        },
+        {
+          "type": "card",
+          "x": 140,
+          "y": 295,
+          "width": 120,
+          "height": 10,
+          "background_color": "#22D3EE"
+        },
+        {
+          "type": "text",
+          "text": "SEED PITCH  ·  2026",
+          "x": 140,
+          "y": 330,
+          "width": 900,
+          "height": 45,
+          "font": "AvenirNext-DemiBold",
+          "size": 24,
+          "color": "#22D3EE"
+        },
+        {
+          "type": "text",
+          "text": "Northstar Labs",
+          "x": 140,
+          "y": 395,
+          "width": 1400,
+          "height": 120,
+          "font": "AvenirNext-Bold",
+          "size": 96,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "Automated ops intelligence for fast-moving hardware teams",
+          "x": 140,
+          "y": 530,
+          "width": 1400,
+          "height": 70,
+          "font": "AvenirNext-Regular",
+          "size": 36,
+          "color": "#94A3B8"
+        },
+        {
+          "type": "text",
+          "text": "founders@northstar.example  ·  San Francisco & Bengaluru",
+          "x": 140,
+          "y": 930,
+          "width": 1200,
+          "height": 45,
+          "font": "AvenirNext-Medium",
+          "size": 22,
+          "color": "#64748B"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Keep the problem visceral: 15 hours lost every week chasing spreadsheet drift.",
+      "transition": {
+        "effect": "push",
+        "duration": 0.45,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#0F172A"
+        },
+        {
+          "type": "text",
+          "text": "THE PROBLEM",
+          "x": 120,
+          "y": 100,
+          "width": 600,
+          "height": 40,
+          "font": "AvenirNext-DemiBold",
+          "size": 22,
+          "color": "#FB7185"
+        },
+        {
+          "type": "text",
+          "text": "Teams lose 15 hrs/week stitching",
+          "x": 120,
+          "y": 150,
+          "width": 1600,
+          "height": 75,
+          "font": "AvenirNext-Bold",
+          "size": 58,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "disconnected factory data together",
+          "x": 120,
+          "y": 220,
+          "width": 1600,
+          "height": 75,
+          "font": "AvenirNext-Bold",
+          "size": 58,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "card",
+          "text": "1\n\nSiloed Telemetry\nLogs live across 6+ vendor portals",
+          "x": 120,
+          "y": 390,
+          "width": 520,
+          "height": 340,
+          "background_color": "#1E293B",
+          "color": "#F8FAFC",
+          "font": "AvenirNext-DemiBold",
+          "size": 30,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "2\n\nManual Reporting\nEngineers export CSVs every Monday",
+          "x": 700,
+          "y": 390,
+          "width": 520,
+          "height": 340,
+          "background_color": "#1E293B",
+          "color": "#F8FAFC",
+          "font": "AvenirNext-DemiBold",
+          "size": 30,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "3\n\nLate Alerts\nDefects surface days after shipment",
+          "x": 1280,
+          "y": 390,
+          "width": 520,
+          "height": 340,
+          "background_color": "#1E293B",
+          "color": "#F8FAFC",
+          "font": "AvenirNext-DemiBold",
+          "size": 30,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Show the single-pane outcome and tie directly to payback time.",
+      "transition": {
+        "effect": "push",
+        "duration": 0.45,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "THE SOLUTION",
+          "x": 120,
+          "y": 90,
+          "width": 600,
+          "height": 40,
+          "font": "AvenirNext-DemiBold",
+          "size": 22,
+          "color": "#0284C7"
+        },
+        {
+          "type": "text",
+          "text": "One live workspace from sensor to alert",
+          "x": 120,
+          "y": 140,
+          "width": 1600,
+          "height": 80,
+          "font": "AvenirNext-Bold",
+          "size": 56,
+          "color": "#0F172A"
+        },
+        {
+          "type": "card",
+          "text": "< 10 min\nConnect any PLC or API",
+          "x": 120,
+          "y": 290,
+          "width": 520,
+          "height": 230,
+          "background_color": "#0EA5E9",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-Bold",
+          "size": 36,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "94%\nFaster anomaly triage",
+          "x": 700,
+          "y": 290,
+          "width": 520,
+          "height": 230,
+          "background_color": "#0F172A",
+          "color": "#F8FAFC",
+          "font": "AvenirNext-Bold",
+          "size": 36,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "3.1×\nROI within 90 days",
+          "x": 1280,
+          "y": 290,
+          "width": 520,
+          "height": 230,
+          "background_color": "#10B981",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-Bold",
+          "size": 36,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "Zero rip-and-replace  ·  SOC 2 Type II ready  ·  Deploys on-prem or cloud",
+          "x": 120,
+          "y": 600,
+          "width": 1680,
+          "height": 110,
+          "background_color": "#E2E8F0",
+          "color": "#0F172A",
+          "font": "AvenirNext-DemiBold",
+          "size": 28,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Highlight 4× ARR growth and zero logo churn across pilot accounts.",
+      "transition": {
+        "effect": "push",
+        "duration": 0.45,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "text": "TRACTION",
+          "x": 120,
+          "y": 85,
+          "width": 600,
+          "height": 40,
+          "font": "AvenirNext-DemiBold",
+          "size": 22,
+          "color": "#10B981"
+        },
+        {
+          "type": "text",
+          "text": "4.2× ARR Growth in 12 Months",
+          "x": 120,
+          "y": 135,
+          "width": 1500,
+          "height": 80,
+          "font": "AvenirNext-Bold",
+          "size": 56,
+          "color": "#0F172A"
+        },
+        {
+          "type": "table",
+          "name": "ARR Table",
+          "x": 120,
+          "y": 290,
+          "width": 780,
+          "height": 430,
+          "header_rows": 1,
+          "header_bg": "#0F172A",
+          "header_text_color": "#FFFFFF",
+          "body_bg": "#FFFFFF",
+          "alt_row_bg": "#F1F5F9",
+          "body_text_color": "#1E293B",
+          "font": "AvenirNext-Regular",
+          "font_size": 22,
+          "header_font": "AvenirNext-DemiBold",
+          "header_font_size": 22,
+          "headers": ["Quarter", "Customers", "ARR ($K)"],
+          "rows": [
+            ["Q1", 8, 190],
+            ["Q2", 14, 340],
+            ["Q3", 23, 580],
+            ["Q4", 31, 800],
+            ["Total", "=SUM(B2:B5)", "=MAX(C2:C5)"]
+          ]
+        },
+        {
+          "type": "chart",
+          "chart_type": "vertical_bar_2d",
+          "group_by": "column",
+          "row_names": ["Q1", "Q2", "Q3", "Q4"],
+          "column_names": ["ARR ($K)"],
+          "data": [[190], [340], [580], [800]],
+          "x": 1030,
+          "y": 280,
+          "width": 770,
+          "height": 460
+        },
+        {
+          "type": "text",
+          "text": "132% net dollar retention  ·  0% logo churn in 2026 cohorts",
+          "x": 120,
+          "y": 820,
+          "width": 1600,
+          "height": 50,
+          "font": "AvenirNext-Medium",
+          "size": 24,
+          "color": "#475569"
+        }
+      ]
+    },
+    {
+      "layout": "Blank",
+      "title_showing": false,
+      "body_showing": false,
+      "presenter_notes": "Close cleanly on the raise amount and next 18-month milestones.",
+      "transition": {
+        "effect": "dissolve",
+        "duration": 0.6,
+        "automatic": false
+      },
+      "elements": [
+        {
+          "type": "card",
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "background_color": "#090D16"
+        },
+        {
+          "type": "text",
+          "text": "THE ASK",
+          "x": 140,
+          "y": 210,
+          "width": 600,
+          "height": 45,
+          "font": "AvenirNext-DemiBold",
+          "size": 24,
+          "color": "#22D3EE"
+        },
+        {
+          "type": "text",
+          "text": "Raising $3.5M Seed",
+          "x": 140,
+          "y": 265,
+          "width": 1500,
+          "height": 110,
+          "font": "AvenirNext-Bold",
+          "size": 84,
+          "color": "#F8FAFC"
+        },
+        {
+          "type": "text",
+          "text": "18 months of runway to reach $3M ARR",
+          "x": 140,
+          "y": 385,
+          "width": 1300,
+          "height": 60,
+          "font": "AvenirNext-Regular",
+          "size": 34,
+          "color": "#94A3B8"
+        },
+        {
+          "type": "card",
+          "text": "55%  Engineering & Product",
+          "x": 140,
+          "y": 530,
+          "width": 520,
+          "height": 120,
+          "background_color": "#0EA5E9",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-DemiBold",
+          "size": 28,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "30%  Enterprise GTM",
+          "x": 700,
+          "y": 530,
+          "width": 520,
+          "height": 120,
+          "background_color": "#1E293B",
+          "color": "#F8FAFC",
+          "font": "AvenirNext-DemiBold",
+          "size": 28,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        },
+        {
+          "type": "card",
+          "text": "15%  Operations & Security",
+          "x": 1260,
+          "y": 530,
+          "width": 520,
+          "height": 120,
+          "background_color": "#10B981",
+          "color": "#FFFFFF",
+          "font": "AvenirNext-DemiBold",
+          "size": 28,
+          "alignment": "center",
+          "vertical_alignment": "center"
+        }
+      ]
+    }
+  ]
+}
