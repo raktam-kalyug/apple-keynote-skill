@@ -5,6 +5,7 @@ import argparse
 import json
 import math
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -106,14 +107,11 @@ def hex_to_as_rgb(color: Any) -> str:
     s = color.strip().lstrip("#")
     if len(s) == 3:
         s = "".join(c * 2 for c in s)
-    if len(s) != 6:
-        raise ValueError(f"Invalid color value: {color!r} (expected #RRGGBB)")
-    try:
-        r = int(s[0:2], 16) * 257
-        g = int(s[2:4], 16) * 257
-        b = int(s[4:6], 16) * 257
-    except ValueError as exc:
-        raise ValueError(f"Invalid hex color value: {color!r} (expected #RRGGBB)") from exc
+    if len(s) != 6 or not re.fullmatch(r"[0-9a-fA-F]{6}", s):
+        raise ValueError(f"Invalid hex color value: {color!r} (expected ASCII #RGB or #RRGGBB)")
+    r = int(s[0:2], 16) * 257
+    g = int(s[2:4], 16) * 257
+    b = int(s[4:6], 16) * 257
     return f"{{{r}, {g}, {b}}}"
 
 
@@ -316,18 +314,21 @@ def emit_element_lines(elem: Dict[str, Any], slide_var: str, idx: int) -> List[s
     if etype == "text":
         text = elem.get("text", "")
         props = [f"object text:{as_quote(text)}"]
-        if elem.get("x") is not None and elem.get("y") is not None:
-            props.append(f"position:{{{int(elem['x'])}, {int(elem['y'])}}}")
         if elem.get("width") is not None:
-            props.append(f"width:{int(elem['width'])}")
-        if elem.get("height") is not None:
-            props.append(f"height:{int(elem['height'])}")
+            props.append(f"width:{int(as_finite_float(elem['width'], 'text.width', min_val=1))}")
         if elem.get("opacity") is not None:
-            props.append(f"opacity:{int(elem['opacity'])}")
+            props.append(f"opacity:{int(as_finite_float(elem['opacity'], 'text.opacity', min_val=0, max_val=100))}")
         if elem.get("rotation") is not None:
-            props.append(f"rotation:{int(elem['rotation'])}")
+            props.append(f"rotation:{int(as_finite_float(elem['rotation'], 'text.rotation', min_val=0, max_val=359))}")
         inner.append(f"set {var} to make new text item with properties {{{', '.join(props)}}}")
         inner.extend(emit_rich_text_style(f"object text of {var}", elem))
+        if elem.get("width") is not None:
+            inner.append(f"set width of {var} to {int(as_finite_float(elem['width'], 'text.width', min_val=1))}")
+        if elem.get("x") is not None and elem.get("y") is not None:
+            # Set position AFTER font/size so Keynote 14.x does not shift y around the text box midpoint.
+            x_val = int(as_finite_float(elem["x"], "text.x"))
+            y_val = int(as_finite_float(elem["y"], "text.y"))
+            inner.append(f"set position of {var} to {{{x_val}, {y_val}}}")
 
     elif etype == "shape":
         props = []

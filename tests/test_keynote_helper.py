@@ -48,10 +48,27 @@ class TestQuotingAndValidation(unittest.TestCase):
             [0, 0, 0, 0],
             "#ZZZZZZ",
             "#1234",
+            "#12345\uff16",
             123,
         ):
             with self.subTest(color=bad), self.assertRaises(ValueError):
                 kh.hex_to_as_rgb(bad)
+
+    def test_text_position_after_font_and_rejects_bool_coords(self) -> None:
+        lines = kh.emit_element_lines(
+            {"type": "text", "text": "Title", "x": 100, "y": 200, "width": 500, "font": "AvenirNext-Bold", "size": 32, "color": "#FFFFFF"},
+            "s1",
+            1,
+        )
+        joined = "\n".join(lines)
+        self.assertGreater(
+            joined.index("set position of el1 to {100, 200}"),
+            joined.index("set size of object text of el1 to 32.0"),
+        )
+        with self.assertRaises(ValueError):
+            kh.emit_element_lines({"type": "text", "text": "hi", "x": True, "y": 10}, "s1", 1)
+        with self.assertRaises(ValueError):
+            kh.emit_element_lines({"type": "text", "text": "hi", "x": 10, "y": 10, "width": True}, "s1", 1)
 
     def test_validate_chart_data_rejects_injection_and_bad_values(self) -> None:
         for bad in (

@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.1.1] - 2026-12-30
+
+### Fixed
+- Set Keynote `text` `position` *after* `font`/`size` so Keynote 14.x does not shift `y` around the text box midpoint.
+- Enforce strict ASCII hex digits (`[0-9a-fA-F]`) in `hex_to_as_rgb()` (rejects fullwidth Unicode digits).
+- Reject boolean values for `text` `x`, `y`, `width`, `opacity`, and `rotation` via `as_finite_float()`.
+
 ## [1.1.0] - 2026-12-29
 
 ### Added
